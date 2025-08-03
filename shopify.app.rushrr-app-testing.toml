@@ -1,0 +1,28 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "8027e2d14a9bb4baafdc93846cd1aecf"
+application_url = "https://newer-computing-leading-years.trycloudflare.com"
+embedded = true
+name = "rushrr-app-testing"
+handle = "rushrr-app-testing"
+
+[build]
+include_config_on_deploy = true
+automatically_update_urls_on_dev = false
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_customers,read_orders,write_products"
+
+[auth]
+redirect_urls = [
+  "https://newer-computing-leading-years.trycloudflare.com/auth/callback",
+  "https://newer-computing-leading-years.trycloudflare.com/auth/shopify/callback",
+  "https://newer-computing-leading-years.trycloudflare.com/api/auth/callback"
+]
+
+[pos]
+embedded = false
